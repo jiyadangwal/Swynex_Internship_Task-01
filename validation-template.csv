@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,160 records and 0 invalid records,160 records and 0 invalid records,PASS,Terminal screenshot
+T02,Missing or empty input,,,,
+T03,Invalid quantity (0),1 record and 1 invalid record,1 record and 1 invalid record,PASS,Terminal screenshot
